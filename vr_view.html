@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>VR Tour View</title>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    <style>
+      body { margin: 0; overflow: hidden; }
+      #back-button {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        z-index: 9999;
+        background-color: #007bff;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1em;
+      }
+      #back-button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+      <body>
+      <a-scene>
+        <a-sky id="vr-sky" rotation="0 -130 0"></a-sky>
+        <a-text id="error-message" value="Error loading 360 image. Please check the URL." position="0 2 -4" color="red" width="10" visible="false"></a-text>
+  
+        <a-camera>
+          <a-cursor></a-cursor>
+        </a-camera>
+      </a-scene>
+      <button id="back-button">Back to Map</button>
+  
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const urlParams = new URLSearchParams(window.location.search);
+          const imageUrl = urlParams.get('image');
+          const spotName = urlParams.get('name'); // Get spot name for potential narration
+          const errorMessage = document.getElementById('error-message');
+  
+          if (imageUrl) {
+            const sky = document.getElementById('vr-sky');
+            sky.setAttribute('src', imageUrl);
+            console.log('VR Sky image loaded:', imageUrl);
+  
+            sky.addEventListener('materialtexturefail', () => {
+              console.error('Failed to load VR image texture:', imageUrl);
+              errorMessage.setAttribute('visible', 'true');
+              alert('Error: Failed to load 360 image. Please ensure the URL is correct and accessible.');
+            });
+  
+            // Add basic narration if a name is provided
+            if (spotName && 'speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(`Welcome to the VR view of ${spotName}. Look around!`);
+                utterance.lang = 'en-US';
+                window.speechSynthesis.speak(utterance);
+            }
+          } else {
+            console.error('No image URL provided for VR view.');
+            errorMessage.setAttribute('visible', 'true');
+            alert('Error: No VR image URL available.');
+          }
+        document.getElementById('back-button').addEventListener('click', () => {
+            window.speechSynthesis.cancel(); // Stop narration
+            window.close(); // Close the VR view tab/window
+        });
+      });
+    </script>
+  </body>
+</html>

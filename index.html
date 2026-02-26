@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Virtual Tour</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map"></div>
+    <div id="controls">
+        <button id="toggle-story">Toggle Story</button>
+        <button id="emergency-medical">Medical Emergency</button>
+        <button id="emergency-fire">Fire Emergency</button>
+        <button id="emergency-police">Police Emergency</button>
+        <button id="emergency-women">Women Safety Emergency</button>
+        <button id="emergency-flood">Flood Emergency</button>
+        <button id="voice-command-toggle">Start Voice Command</button>
+    </div>
+    
+    <div id="places-panel">
+        <h3>Places to Visit</h3>
+        <ul id="places-list">
+            <!-- Tourist spots will be loaded here -->
+        </ul>
+    </div>
+
+    <div id="story-panel" class="hidden">
+        <h3 id="spot-name"></h3>
+        <p id="spot-story"></p>
+        <p id="spot-fact" class="hidden"></p>
+        <button id="narrate-story">Narrate Story</button>
+        <button id="reveal-fact">Reveal Hidden Fact</button>
+        <button id="view-street-view">View Street View</button>
+        <button id="view-in-vr">View in VR</button>
+        <div id="street-view-controls">
+            <!-- Street View view buttons will be dynamically added here -->
+        </div>
+        <button id="get-gemini-suggestions">Get Gemini Suggestions</button>
+        <div id="gemini-response" style="margin-top: 15px; padding: 10px; background-color: #f0f0f0; border-radius: 5px;">
+            <!-- Gemini AI suggestions will appear here -->
+        </div>
+        <p id="distance"></p>
+    </div>
+    <div id="emergency-panel" class="hidden">
+        <h3>Emergency Contacts</h3>
+        <div id="emergency-contact-details"></div>
+        <button id="close-emergency">Close</button>
+    </div>
+
+    <div id="street-view-panel" class="hidden">
+        <button id="close-street-view">Close Street View</button>
+        <iframe id="street-view-iframe" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

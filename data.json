@@ -1,0 +1,40 @@
+[
+    {
+        "id": "taj_mahal",
+        "name": "Taj Mahal",
+        "location": [27.1751, 78.0421],
+        "type": "main_monument",
+        "story": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by the Mughal emperor Shah Jahan to house the tomb of his favourite wife, Mumtaz Mahal. It also houses the tomb of Shah Jahan himself.",
+        "hidden_fact": "The Taj Mahal changes color throughout the day, appearing pinkish in the morning, milky white in the evening, and golden at night when illuminated by the moon.",
+        "streetViewUrls": {
+            "entrance": "https://www.google.com/maps/embed?pb=!4v1701!6m8!1m7!1sCAoSLEFGMVFpcFBFbnRyYW5jZV9UYWpNYWhhbA!2m2!1d27.1754!2d78.0422!3f90!4f0!5f0.7820865974627469",
+            "front": "https://www.google.com/maps/embed?pb=!4v1702!6m8!1m7!1sCAoSLEFGMVFpcFBGcm9udF92aWV3X1Rha01haGFs!2m2!1d27.1751!2d78.0421!3f0!4f0!5f0.7820865974627469",
+            "side": "https://www.google.com/maps/embed?pb=!4v1703!6m8!1m7!1sCAoSLEFGMVFpcFBTaWRlX1ZpZXdfVGFq!2m2!1d27.1753!2d78.0417!3f270!4f0!5f0.7820865974627469",
+            "garden": "https://www.google.com/maps/embed?pb=!4v1704!6m8!1m7!1sCAoSLEFGMVFpcFBHYXJkZW5fdmlld19UYWo!2m2!1d27.1749!2d78.0420!3f180!4f0!5f0.7820865974627469",
+            "back": "https://www.google.com/maps/embed?pb=!4v1705!6m8!1m7!1sCAoSLEFGMVFpcFBZYW11bmFfYmFja192aWV3!2m2!1d27.1748!2d78.0430!3f180!4f0!5f0.7820865974627469"
+        },
+        "vrImageUrl": "image/taj_mahal_360.jpg"
+    },
+    {
+        "id": "mehtab_bagh",
+        "name": "Mehtab Bagh (Moonlight Garden)",
+        "location": [27.1804, 78.0424],
+        "type": "hidden_spot",
+        "story": "Mehtab Bagh is a charbagh complex in Agra, North India, located on the left bank of the Yamuna River, opposite the Taj Mahal. It was built by Emperor Babur, and designed as a perfect viewing point for the Taj Mahal across the river.",
+        "hidden_fact": "It is believed that Shah Jahan wanted to build a black Taj Mahal opposite the white one, and Mehtab Bagh was chosen as the site for this legendary structure.",
+        "streetViewUrls": {
+            "default": "https://www.google.com/maps/embed?pb=!4v1771087301144!6m8!1m7!1s0wr72yzs1jZX9tifIu_iiw!2m2!1d27.18038710006866!2d78.04207275843967!3f0!4f-2.61004638671875!5f0.7820865974627469"
+        }
+    },
+    {
+        "id": "agra_fort",
+        "name": "Agra Fort",
+        "location": [27.1799, 78.0211],
+        "type": "main_monument",
+        "story": "Agra Fort is a historical fort in the city of Agra in India. It was the main residence of the emperors of the Mughal Dynasty until 1638, when the capital was shifted from Agra to Delhi. It is a UNESCO World Heritage site.",
+        "hidden_fact": "The fort has a number of palaces and halls, including Jahangir Palace, Khas Mahal, and Diwan-i-Am. Shah Jahan was imprisoned in the Agra Fort by his son Aurangzeb, and he spent his last years viewing the Taj Mahal from a window in the fort.",
+        "streetViewUrls": {
+            "default": "https://www.google.com/maps/embed?pb=!4v1771087435151!6m8!1m7!1smqKPWsk1OMwAL0AZ1fS2Mw!2m2!1d27.17967186868951!2d78.02173884772297!3f81.56660204996824!4f0!5f0.7820865974627469"
+        }
+    }
+]

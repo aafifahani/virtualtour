@@ -1,0 +1,44 @@
+[
+    {
+        "type": "Medical",
+        "name": "Local Hospital A",
+        "phone": "+91-123-4567890",
+        "location": [27.1760, 78.0350],
+        "description": "General hospital with emergency services."
+    },
+    {
+        "type": "Medical",
+        "name": "Local Clinic B",
+        "phone": "+91-123-1122334",
+        "location": [27.1700, 78.0480],
+        "description": "Small clinic, good for minor emergencies."
+    },
+    {
+        "type": "Fire",
+        "name": "Fire Station - Central",
+        "phone": "+91-101",
+        "location": [27.1850, 78.0250],
+        "description": "Main fire department."
+    },
+    {
+        "type": "Police",
+        "name": "Police Station - City Centre",
+        "phone": "+91-100",
+        "location": [27.1780, 78.0400],
+        "description": "Primary police station."
+    },
+    {
+        "type": "Women Safety",
+        "name": "Women's Helpline",
+        "phone": "+91-1098",
+        "location": [27.1751, 78.0421],
+        "description": "National helpline for women in distress."
+    },
+    {
+        "type": "Flood",
+        "name": "Disaster Management Office",
+        "phone": "+91-1070",
+        "location": [27.1800, 78.0300],
+        "description": "Local disaster response coordination."
+    }
+]
